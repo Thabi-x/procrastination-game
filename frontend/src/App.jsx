@@ -25,7 +25,7 @@ function App() {
   return (
     <div className="app">
 
-      <h1>🎮 Procrastination Game</h1>
+      <h1>🎮 PROCRASTINATION GAME</h1>
 
       <Score xp={xp} level={level} />
 
